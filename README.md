@@ -95,7 +95,7 @@ Screenshots demonstrating each stage of the project can be found in the `/screen
 
 The complete project report is available in the repository:
 
-* [Project Report](./Report.pdf)
+* [Project Report](./report.pdf)
 * [References](./References.md)
 
 ---
