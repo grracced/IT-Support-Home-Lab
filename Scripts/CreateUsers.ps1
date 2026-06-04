@@ -1,5 +1,5 @@
 # Import users from CSV
-Import-Csv "C:\Scripts\users.csv" | ForEach-Object {
+Import-Csv "C:\data\Users.csv" | ForEach-Object {
     $username = $_.Username
     $password = ConvertTo-SecureString "User@12345" -AsPlainText -Force
 
